@@ -1,3 +1,4 @@
 class CmsGraph {
-  const CmsGraph();
+  final String? name;
+  const CmsGraph([this.name]);
 }

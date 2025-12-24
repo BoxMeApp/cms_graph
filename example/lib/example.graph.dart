@@ -7,4 +7,4 @@ part of 'example.dart';
 // CmsGraphGenerator
 // **************************************************************************
 
-const hello = 'Cms';
+const hello = 1;
