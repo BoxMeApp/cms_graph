@@ -1,0 +1,15 @@
+targets:
+  $default:
+    builders:
+      cms_graph:
+        enabled: true
+
+builders:
+  cms_graph:
+    target: ":cms_graph_generator"
+    import: "package:cms_graph/src/builder.dart"
+    builder_factories: ["cmsGraphBuilder"]
+    build_extensions: {".dart": [".graph.dart"]}
+    auto_apply: dependents
+    build_to: source
+    # applies_builders: ["source_gen|combining_builder"]

@@ -1,0 +1,19 @@
+name: cms_graph
+description: A starting point for Dart libraries or applications.
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.10.4
+
+resolution: workspace
+
+dependencies:
+  cms_annotation: ^1.0.0
+  analyzer: ^9.0.0
+  build: ^4.0.3
+  source_gen: ^4.1.1
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6

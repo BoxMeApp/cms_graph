@@ -1,0 +1,3 @@
+class CmsGraph {
+  const CmsGraph();
+}
